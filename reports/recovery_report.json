@@ -1,0 +1,34 @@
+{
+    "generated_at": "2026-12-13T19:29:31.241480+00:00",
+    "namespace": "predictive-recovery",
+    "deployment": "predictive-app",
+    "execution_mode": "SIMULATION_ONLY",
+    "recovery_result": "NOT_REQUIRED",
+    "total_pods_checked": 3,
+    "recovery_recommendations": [
+        {
+            "pod": "predictive-app-694b96499d-n6fph",
+            "risk_level": "LOW",
+            "risk_score": 0,
+            "kubernetes_phase": "Running",
+            "kubernetes_ready": true,
+            "recommended_action": "NO_ACTION"
+        },
+        {
+            "pod": "predictive-app-694b96499d-m77ft",
+            "risk_level": "LOW",
+            "risk_score": 0,
+            "kubernetes_phase": "Running",
+            "kubernetes_ready": true,
+            "recommended_action": "NO_ACTION"
+        },
+        {
+            "pod": "predictive-app-694b96499d-8p729",
+            "risk_level": "LOW",
+            "risk_score": 0,
+            "kubernetes_phase": "Running",
+            "kubernetes_ready": true,
+            "recommended_action": "NO_ACTION"
+        }
+    ]
+}
